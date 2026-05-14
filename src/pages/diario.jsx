@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import './diario.css'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001'
+const API_URL = import.meta.env.VITE_API_URL
 
 const BEBIDAS_KEYWORDS = [
   'water', 'juice', 'milk', 'coffee', 'tea', 'beer', 'wine',
