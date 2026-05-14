@@ -1,0 +1,351 @@
+.pers-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.pers-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 0;
+}
+
+.pers-content {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+/* HEADER */
+.pers-header {
+  position: absolute;
+  top: 60px;
+  left: 16px;
+  right: 16px;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  z-index: 5;
+}
+
+.pers-titulo {
+  font-size: 20px;
+  font-weight: 900;
+  color: #2a2a2a;
+}
+
+.pers-subtitulo {
+  font-size: 12px;
+  color: #6a5a4a;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.estrellas-badge {
+  background: white;
+  border-radius: 16px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+.estrella-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.estrellas-valor {
+  font-size: 16px;
+  font-weight: 900;
+  color: #2a2a2a;
+  line-height: 1;
+}
+
+.estrellas-label {
+  font-size: 10px;
+  color: #aaa;
+  line-height: 1;
+}
+
+/* PANCITA */
+.pers-mascot {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  right: 0;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 2;
+  margin: 0;
+}
+
+.pancita-wrapper {
+  position: relative;
+  width: 235px;
+  height: 245px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.pers-pancita-img {
+  height: 100%;
+  max-height: 242px;
+  object-fit: contain;
+  filter:
+    drop-shadow(0 20px 30px rgba(0,0,0,0.25))
+    drop-shadow(0 8px 12px rgba(0,0,0,0.15));
+  position: relative;
+  z-index: 2;
+}
+
+/* ACCESORIOS SOBRE PANCITA */
+.accesorio-gorro {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+   width: 117px;
+  object-fit: contain;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.accesorio-lentes {
+  position: absolute;
+  top: 51px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 104px;
+  object-fit: contain;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.accesorio-zapatos {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 142px;
+  object-fit: contain;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* PANEL */
+.pers-panel {
+  position: absolute;
+  top: 392px;
+  left: 0;
+  right: 0;
+  bottom: 68px;
+  background: white;
+  border-radius: 24px 24px 0 0;
+  padding: 14px 14px 0;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+
+.pers-section-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #2a2a2a;
+  margin-bottom: 10px;
+}
+
+.pers-column-titles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.pers-column-titles img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  justify-self: center;
+}
+
+/* GRID */
+.pers-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  padding-bottom: 20px;
+  height: calc(100% - 78px);
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.pers-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.pers-fila {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.pers-item {
+  background: #fdf8f2;
+  border-radius: 18px;
+  padding: 12px 8px;
+  min-height: 128px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid transparent;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pers-item.preview {
+  border-color: #f4c84f;
+  background: #fff8df;
+  transform: translateY(-2px);
+}
+
+.pers-item.equipado {
+  border-color: #4a7c3f;
+  background: #f0f7ee;
+}
+
+.pers-item.bloqueado {
+  opacity: 0.55;
+}
+
+.pers-item-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.pers-item-nombre {
+  font-size: 10px;
+  font-weight: 700;
+  color: #3a2a1a;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.pers-item-precio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #3a2a1a;
+  min-height: 16px;
+}
+
+.pers-estrella-mini {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.pers-check-mini {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 3px;
+}
+
+.pers-comprado {
+  font-size: 11px;
+  color: #4a7c3f;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pers-confirmar {
+  font-size: 11px;
+  color: #4a7c3f;
+  font-weight: 900;
+}
+
+.pers-preview-text {
+  font-size: 11px;
+  color: #4a7c3f;
+  font-weight: 800;
+}
+
+.pers-sin-puntos {
+  font-size: 11px;
+  color: #c55;
+  font-weight: 800;
+}
+
+/* NAV */
+.bottom-nav {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 78px;
+  display: flex;
+  align-items: flex-start;
+  background: white;
+  border-top: 1px solid #f0ebe4;
+  padding: 9px 0 14px;
+  z-index: 999;
+}
+
+.nav-item {
+  flex: 1;
+  height: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  cursor: pointer;
+  color: #bbb;
+}
+
+.nav-icon {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+  opacity: 0.35;
+}
+
+.nav-item span {
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.nav-item.active .nav-icon {
+  opacity: 1;
+}
+
+.nav-item.active span {
+  color: #4a7c3f;
+}

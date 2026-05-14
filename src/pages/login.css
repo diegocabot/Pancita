@@ -1,0 +1,272 @@
+.login-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #fdf6ee;
+}
+
+.bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 0;
+}
+
+.login-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 0px 26px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* LOGO + FRASE */
+
+.login-top {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 3;
+}
+
+.logo-img {
+  width: 285px;
+  object-fit: contain;
+}
+
+.pancita-subtitle {
+  margin-top: 10px;
+  font-size: 15px;
+  width: 300px;
+  max-width: 300px;
+  color: #4a3828;
+  text-align: center;
+  line-height: 1.15;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0;
+  white-space: normal;
+}
+
+/* PANCITA — no tocado */
+
+.login-mascot {
+  width: 100%;
+  height: 530px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  flex-shrink: 0;
+  padding-bottom: 0;
+}
+
+.mascot-img {
+  width: 250px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.28));
+  margin-bottom: 20px;
+}
+
+/* BOTONES */
+
+.login-buttons {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.btn-primary {
+  width: 100%;
+  height: 50px;
+  background: #4a7c3f;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: #3a6b2e;
+}
+
+.btn-secondary {
+  width: 100%;
+  height: 50px;
+  background: white;
+  color: #4a7c3f;
+  border: 2.5px solid #4a7c3f;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #f0f7ee;
+}
+
+.btn-icon,
+.btn-icon-green {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+}
+
+/* SEGURIDAD */
+
+.security-note {
+  width: 100%;
+  height: 22px;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.security-note span {
+  font-size: 10px;
+  color: #5a4a3a;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+.security-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* FORMULARIOS: iniciar sesión / crear cuenta */
+
+.form-mode {
+  padding: 110px 26px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* En formularios, el logo queda centrado arriba */
+.form-mode .login-top {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: translateY(-15px);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+.form-mode .logo-img {
+  width: 225px;
+  object-fit: contain;
+}
+
+/* En formularios no mostramos el subtítulo */
+.form-mode .pancita-subtitle {
+  display: none;
+}
+
+.form-mode .login-mascot,
+.form-mode .login-buttons,
+.form-mode .security-note {
+  display: none;
+}
+
+.form-card {
+  width: 100%;
+  background: white;
+  border-radius: 28px;
+  padding: 30px 22px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 4px 28px rgba(0, 0, 0, 0.08);
+}
+
+.form-title {
+  font-size: 25px;
+  font-weight: 800;
+  color: #3a6b2a;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.input-field {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  border: 2px solid #e8e0d8;
+  border-radius: 14px;
+  font-size: 15px;
+  outline: none;
+  background: #fdf8f4;
+  color: #3a3028;
+  transition: border 0.2s;
+}
+
+.input-field:focus {
+  border-color: #4a7c3f;
+}
+
+.form-card .btn-primary {
+  margin-top: 8px;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #4a7c3f;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  padding: 2px;
+  width: 100%;
+}
+
+.btn-link.gray {
+  color: #9a8a7a;
+  font-weight: 400;
+}
+
+.login-error {
+  color: #ef4444;
+  font-size: 13px;
+  text-align: center;
+  font-weight: 600;
+  background: #fff0f0;
+  border-radius: 10px;
+  padding: 8px 12px;
+}
